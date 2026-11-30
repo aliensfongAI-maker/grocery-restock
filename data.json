@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:05:58+08:00",
+  "updatedAt": "2026-11-30T11:34:46+08:00",
   "items": [
     {
       "type": "紙品／即棄品",
@@ -2077,6 +2077,60 @@
         }
       ],
       "subtype": "嬰兒玩具",
+      "qty": 1
+    },
+    {
+      "type": "嬰兒用品／食品",
+      "name": "反斗奇兵多彩通粉200g【平行進口貨品】",
+      "lastPurchased": "2026-12-01",
+      "daysSince": -1,
+      "suggest": "在途",
+      "note": "",
+      "image": "https://cdn-mms.hktvmall.com/hktv/mms/uploadProductImage/1094/80e9/6ee0/NKjMOytSau20221129110223_1200.jpg",
+      "imageAlt": "反斗奇兵多彩通粉200g【平行進口貨品】",
+      "brands": [
+        {
+          "brand": null,
+          "lastPurchased": "2026-12-01",
+          "daysSince": -1,
+          "image": "https://cdn-mms.hktvmall.com/hktv/mms/uploadProductImage/1094/80e9/6ee0/NKjMOytSau20221129110223_1200.jpg",
+          "imageAlt": "反斗奇兵多彩通粉200g【平行進口貨品】",
+          "link": "https://www.hktvmall.com/p/S2214001_S_RW000370N",
+          "note": "",
+          "title": "反斗奇兵多彩通粉200g【平行進口貨品】",
+          "pack": "200g",
+          "qty": 1
+        }
+      ],
+      "subtype": "嬰兒食品",
+      "pack": "200g",
+      "qty": 1
+    },
+    {
+      "type": "嬰兒用品／食品",
+      "name": "幼兒有機迷你蝴蝶粉 300g - 迪士尼 (0487)",
+      "lastPurchased": "2026-12-01",
+      "daysSince": -1,
+      "suggest": "在途",
+      "note": "",
+      "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/a411/57bd/2ee9/nKqzbhERhk20260513184711_1200.png",
+      "imageAlt": "幼兒有機迷你蝴蝶粉 300g - 迪士尼 (0487)",
+      "brands": [
+        {
+          "brand": null,
+          "lastPurchased": "2026-12-01",
+          "daysSince": -1,
+          "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/a411/57bd/2ee9/nKqzbhERhk20260513184711_1200.png",
+          "imageAlt": "幼兒有機迷你蝴蝶粉 300g - 迪士尼 (0487)",
+          "link": "https://www.hktvmall.com/p/H0119003_S_DC-0487",
+          "note": "",
+          "title": "幼兒有機迷你蝴蝶粉 300g - 迪士尼 (0487)",
+          "pack": "300g",
+          "qty": 1
+        }
+      ],
+      "subtype": "嬰兒食品",
+      "pack": "300g",
       "qty": 1
     },
     {
@@ -6073,6 +6127,31 @@
       "qty": 2
     },
     {
+      "type": "冷凍／急凍食品",
+      "name": "波蘭無激素添加雞下脾 (1公斤) (急凍 -18°C)",
+      "lastPurchased": "2026-12-01",
+      "daysSince": -1,
+      "suggest": "在途",
+      "note": "",
+      "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/2a0a/e57c/24b1/UhBQjwbhwd20261109175519_1200.jpg",
+      "imageAlt": "波蘭無激素添加雞下脾 (1公斤) (急凍 -18°C)",
+      "brands": [
+        {
+          "brand": null,
+          "lastPurchased": "2026-12-01",
+          "daysSince": -1,
+          "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/2a0a/e57c/24b1/UhBQjwbhwd20261109175519_1200.jpg",
+          "imageAlt": "波蘭無激素添加雞下脾 (1公斤) (急凍 -18°C)",
+          "link": "https://www.hktvmall.com/p/H0888001_S_10158413",
+          "note": "",
+          "title": "波蘭無激素添加雞下脾 (1公斤) (急凍 -18°C)",
+          "qty": 1
+        }
+      ],
+      "subtype": "急凍肉類",
+      "qty": 1
+    },
+    {
       "type": "鹽／糖／生粉",
       "name": "生粉",
       "lastPurchased": "2026-09-15",
@@ -7541,82 +7620,6 @@
       "subtype": "內用藥品",
       "pack": "16粒",
       "qty": 2
-    },
-    {
-      "type": "未對上分類",
-      "name": "反斗奇兵多彩通粉200g【平行進口貨品】",
-      "lastPurchased": "2026-12-01",
-      "daysSince": -1,
-      "suggest": "在途",
-      "note": "分類未對上（暫列）",
-      "image": "https://cdn-mms.hktvmall.com/hktv/mms/uploadProductImage/1094/80e9/6ee0/NKjMOytSau20221129110223_1200.jpg",
-      "imageAlt": "反斗奇兵多彩通粉200g【平行進口貨品】",
-      "brands": [
-        {
-          "brand": null,
-          "lastPurchased": "2026-12-01",
-          "daysSince": -1,
-          "image": "https://cdn-mms.hktvmall.com/hktv/mms/uploadProductImage/1094/80e9/6ee0/NKjMOytSau20221129110223_1200.jpg",
-          "imageAlt": "反斗奇兵多彩通粉200g【平行進口貨品】",
-          "link": "https://www.hktvmall.com/p/S2214001_S_RW000370N",
-          "note": "",
-          "title": "反斗奇兵多彩通粉200g【平行進口貨品】",
-          "pack": "200g",
-          "qty": 1
-        }
-      ],
-      "pack": "200g",
-      "qty": 1
-    },
-    {
-      "type": "未對上分類",
-      "name": "幼兒有機迷你蝴蝶粉 300g - 迪士尼 (0487)",
-      "lastPurchased": "2026-12-01",
-      "daysSince": -1,
-      "suggest": "在途",
-      "note": "分類未對上（暫列）",
-      "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/a411/57bd/2ee9/nKqzbhERhk20260513184711_1200.png",
-      "imageAlt": "幼兒有機迷你蝴蝶粉 300g - 迪士尼 (0487)",
-      "brands": [
-        {
-          "brand": null,
-          "lastPurchased": "2026-12-01",
-          "daysSince": -1,
-          "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/a411/57bd/2ee9/nKqzbhERhk20260513184711_1200.png",
-          "imageAlt": "幼兒有機迷你蝴蝶粉 300g - 迪士尼 (0487)",
-          "link": "https://www.hktvmall.com/p/H0119003_S_DC-0487",
-          "note": "",
-          "title": "幼兒有機迷你蝴蝶粉 300g - 迪士尼 (0487)",
-          "pack": "300g",
-          "qty": 1
-        }
-      ],
-      "pack": "300g",
-      "qty": 1
-    },
-    {
-      "type": "未對上分類",
-      "name": "波蘭無激素添加雞下脾 (1公斤) (急凍 -18°C)",
-      "lastPurchased": "2026-12-01",
-      "daysSince": -1,
-      "suggest": "在途",
-      "note": "分類未對上（暫列）",
-      "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/2a0a/e57c/24b1/UhBQjwbhwd20261109175519_1200.jpg",
-      "imageAlt": "波蘭無激素添加雞下脾 (1公斤) (急凍 -18°C)",
-      "brands": [
-        {
-          "brand": null,
-          "lastPurchased": "2026-12-01",
-          "daysSince": -1,
-          "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/2a0a/e57c/24b1/UhBQjwbhwd20261109175519_1200.jpg",
-          "imageAlt": "波蘭無激素添加雞下脾 (1公斤) (急凍 -18°C)",
-          "link": "https://www.hktvmall.com/p/H0888001_S_10158413",
-          "note": "",
-          "title": "波蘭無激素添加雞下脾 (1公斤) (急凍 -18°C)",
-          "qty": 1
-        }
-      ],
-      "qty": 1
     }
   ]
 }
