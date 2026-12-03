@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:06:18+08:00",
+  "updatedAt": "2026-12-03T15:13:02+08:00",
   "items": [
     {
       "type": "紙品／即棄品",
@@ -160,13 +160,25 @@
     {
       "type": "紙品／即棄品",
       "name": "廁紙",
-      "lastPurchased": "2026-09-24",
-      "daysSince": 70,
-      "suggest": "暫緩",
-      "note": "約每 26 日一卷 · 預計 32 日要補貨；近已補，暫緩",
-      "image": "https://medias.pns.hk/publishing/PNSHK-164049-front-thumbnail.jpg?version=1786623612",
-      "imageAlt": "極致綿柔四層衛生紙裝(微燻木香)[10卷裝] VIP26:$400-$30 買2慳$25.8",
+      "lastPurchased": "2026-12-04",
+      "daysSince": -1,
+      "suggest": "在途",
+      "note": "約每 30 日一卷 · 預計 31 日要補貨；近已補，暫緩",
+      "image": "https://cdn-mms.hktvmall.com/hktv/mms/uploadProductImage/c076/833d/9d2b/SBDSkDHHZy20230627165355_1200.jpg",
+      "imageAlt": "[原箱27卷] 極致綿柔四層衛生紙 (淨味清新) #紙巾#廁紙#卷紙",
       "brands": [
+        {
+          "brand": null,
+          "lastPurchased": "2026-12-04",
+          "daysSince": -1,
+          "image": "https://cdn-mms.hktvmall.com/hktv/mms/uploadProductImage/c076/833d/9d2b/SBDSkDHHZy20230627165355_1200.jpg",
+          "imageAlt": "[原箱27卷] 極致綿柔四層衛生紙 (淨味清新) #紙巾#廁紙#卷紙",
+          "link": "https://www.hktvmall.com/p/H0888001_S_P10154454",
+          "note": "",
+          "title": "[原箱27卷] 極致綿柔四層衛生紙 (淨味清新) #紙巾#廁紙#卷紙",
+          "pack": "27卷",
+          "qty": 1
+        },
         {
           "brand": "唯潔雅",
           "lastPurchased": "2026-09-24",
@@ -239,18 +251,6 @@
         },
         {
           "brand": null,
-          "lastPurchased": "2025-10-31",
-          "daysSince": 398,
-          "image": "https://cdn-mms.hktvmall.com/hktv/mms/uploadProductImage/c076/833d/9d2b/SBDSkDHHZy20230627165355_1200.jpg",
-          "imageAlt": "[原箱27卷] 極致綿柔四層衛生紙 (淨味清新) #紙巾#廁紙#卷紙",
-          "link": "https://www.hktvmall.com/p/H0888001_S_P10154454",
-          "note": "",
-          "title": "[原箱27卷] 極致綿柔四層衛生紙 (淨味清新) #紙巾#廁紙#卷紙",
-          "pack": "27卷",
-          "qty": 1
-        },
-        {
-          "brand": null,
           "lastPurchased": "2025-09-10",
           "daysSince": 449,
           "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/856f/e24d/1e61/idfMdZGQCu20260310151123_1200.webp",
@@ -299,7 +299,7 @@
       ],
       "subtype": "廁紙",
       "pack": "10卷",
-      "qty": 4
+      "qty": 1
     },
     {
       "type": "紙品／即棄品",
@@ -331,13 +331,24 @@
     {
       "type": "紙品／即棄品",
       "name": "懸掛式面紙",
-      "lastPurchased": "2026-11-18",
-      "daysSince": 15,
-      "suggest": "優先",
-      "note": "約每 7 日一包 · 預計已到期",
+      "lastPurchased": "2026-12-04",
+      "daysSince": -1,
+      "suggest": "在途",
+      "note": "約每 5 日一包 · 預計 6 日要補貨",
       "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/c95f/9e1b/3cd5/fpmVlfeqVm20260518161249_1200.jpg",
-      "imageAlt": "[2件優惠裝] 皇牌系列懸掛式面紙 (忠犬麻糬柴犬/蠟筆小新)",
+      "imageAlt": "皇牌系列懸掛式面紙 (忠犬麻糬柴犬/蠟筆小新)(新舊包裝隨機發送)",
       "brands": [
+        {
+          "brand": null,
+          "lastPurchased": "2026-12-04",
+          "daysSince": -1,
+          "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/c95f/9e1b/3cd5/fpmVlfeqVm20260518161249_1200.jpg",
+          "imageAlt": "皇牌系列懸掛式面紙 (忠犬麻糬柴犬/蠟筆小新)(新舊包裝隨機發送)",
+          "link": "https://www.hktvmall.com/p/H0888001_S_10157998",
+          "note": "",
+          "title": "皇牌系列懸掛式面紙 (忠犬麻糬柴犬/蠟筆小新)(新舊包裝隨機發送)",
+          "qty": 1
+        },
         {
           "brand": "唯潔雅",
           "lastPurchased": "2026-11-18",
@@ -348,17 +359,6 @@
           "note": "",
           "title": "VIRJOY 4層懸掛式面紙 (新舊包裝隨機發貨)",
           "qty": 2
-        },
-        {
-          "brand": null,
-          "lastPurchased": "2026-11-14",
-          "daysSince": 19,
-          "image": null,
-          "imageAlt": null,
-          "link": "https://www.hktvmall.com/p/H0888001_S_10157998",
-          "note": "",
-          "title": "皇牌系列懸掛式面紙 (忠犬麻糬柴犬/蠟筆小新)(新舊包裝隨機發送)",
-          "qty": 1
         },
         {
           "brand": null,
@@ -407,7 +407,7 @@
       ],
       "subtype": "面紙",
       "pack": "250g",
-      "qty": 2
+      "qty": 1
     },
     {
       "type": "紙品／即棄品",
@@ -757,13 +757,25 @@
     {
       "type": "家居清潔用品",
       "name": "洗衣液（一般）",
-      "lastPurchased": "2026-12-01",
-      "daysSince": 2,
-      "suggest": "暫緩",
-      "note": "約每 26 日一件 · 預計 24 日要補貨",
+      "lastPurchased": "2026-12-04",
+      "daysSince": -1,
+      "suggest": "在途",
+      "note": "約每 5 日一件 · 預計 6 日要補貨",
       "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/5173/fd5b/a1ae/qodXLuaiKw20241218155638_1200.jpg",
       "imageAlt": "潔霸抗菌除噏臭洗衣液 720克 (室內晾乾/手洗機洗適用) (4511...",
       "brands": [
+        {
+          "brand": null,
+          "lastPurchased": "2026-12-04",
+          "daysSince": -1,
+          "image": null,
+          "imageAlt": null,
+          "link": "https://www.hktvmall.com/p/H0888001_S_10163872",
+          "note": "",
+          "title": "[澳洲直送]天然環保洗衣液 2L",
+          "pack": "2L",
+          "qty": 1
+        },
         {
           "brand": null,
           "lastPurchased": "2026-12-01",
@@ -5738,13 +5750,24 @@
     {
       "type": "冷凍／急凍食品",
       "name": "雞翼",
-      "lastPurchased": "2026-12-01",
-      "daysSince": 2,
-      "suggest": "優先",
-      "note": "約每 7 日一件 · 預計 4 日要補貨",
-      "image": "https://cdn-mms.hktvmall.com/hktv/mms/uploadProductImage/8a43/788b/34b5/UlnyynICZg20240110015756_1200.png",
-      "imageAlt": "[優惠孖裝]波蘭無激素添加雞中翼1磅(454克)(急凍-18°C)#1",
+      "lastPurchased": "2026-12-04",
+      "daysSince": -1,
+      "suggest": "在途",
+      "note": "約每 5 日一件 · 預計 5 日要補貨；家居送貨",
+      "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/7b2e/4535/b994/jTcIsjqmhr20260904112700_1200.png",
+      "imageAlt": "[優惠孖裝] 波蘭無添加激素雞中翼 (急凍 -18°C) #100%",
       "brands": [
+        {
+          "brand": null,
+          "lastPurchased": "2026-12-04",
+          "daysSince": -1,
+          "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/7b2e/4535/b994/jTcIsjqmhr20260904112700_1200.png",
+          "imageAlt": "[優惠孖裝] 波蘭無添加激素雞中翼 (急凍 -18°C) #100%",
+          "link": "https://www.hktvmall.com/p/H0888001_S_10158411A",
+          "note": "",
+          "title": "[優惠孖裝] 波蘭無添加激素雞中翼 (急凍 -18°C) #100%",
+          "qty": 1
+        },
         {
           "brand": null,
           "lastPurchased": "2026-12-01",
@@ -5754,17 +5777,6 @@
           "link": "https://www.hktvmall.com/p/H0888001_S_10155714A",
           "note": "",
           "title": "[優惠孖裝]波蘭無激素添加雞中翼1磅(454克)(急凍-18°C)#1",
-          "qty": 1
-        },
-        {
-          "brand": null,
-          "lastPurchased": "2026-11-17",
-          "daysSince": 16,
-          "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/7b2e/4535/b994/jTcIsjqmhr20260904112700_1200.png",
-          "imageAlt": "[優惠孖裝] 波蘭無添加激素雞中翼 (急凍 -18°C) #100%",
-          "link": "https://www.hktvmall.com/p/H0888001_S_10158411A",
-          "note": "",
-          "title": "[優惠孖裝] 波蘭無添加激素雞中翼 (急凍 -18°C) #100%",
           "qty": 1
         },
         {
@@ -7632,6 +7644,30 @@
       "subtype": "內用藥品",
       "pack": "16粒",
       "qty": 2
+    },
+    {
+      "type": "未對上分類",
+      "name": "480毫升真空保溫瓶(超輕) - 粉黄色",
+      "lastPurchased": "2026-12-04",
+      "daysSince": -1,
+      "suggest": "在途",
+      "note": "分類未對上（暫列）",
+      "image": null,
+      "imageAlt": null,
+      "brands": [
+        {
+          "brand": null,
+          "lastPurchased": "2026-12-04",
+          "daysSince": -1,
+          "image": null,
+          "imageAlt": null,
+          "link": "https://www.hktvmall.com/p/H0273003_S_JON-480-Y",
+          "note": "",
+          "title": "480毫升真空保溫瓶(超輕) - 粉黄色",
+          "qty": 1
+        }
+      ],
+      "qty": 1
     }
   ]
 }
