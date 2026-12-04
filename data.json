@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:08:35+08:00",
+  "updatedAt": "2026-12-04T09:39:28+08:00",
   "items": [
     {
       "type": "紙品／即棄品",
@@ -2166,6 +2166,31 @@
       ],
       "subtype": "嬰兒食品",
       "pack": "300g",
+      "qty": 1
+    },
+    {
+      "type": "嬰兒用品／食品",
+      "name": "480毫升真空保溫瓶(超輕) - 粉黄色",
+      "lastPurchased": "2026-12-04",
+      "daysSince": 0,
+      "suggest": "在途",
+      "note": "",
+      "image": null,
+      "imageAlt": null,
+      "brands": [
+        {
+          "brand": null,
+          "lastPurchased": "2026-12-04",
+          "daysSince": 0,
+          "image": null,
+          "imageAlt": null,
+          "link": "https://www.hktvmall.com/p/H0273003_S_JON-480-Y",
+          "note": "",
+          "title": "480毫升真空保溫瓶(超輕) - 粉黄色",
+          "qty": 1
+        }
+      ],
+      "subtype": "嬰兒用品",
       "qty": 1
     },
     {
@@ -7655,30 +7680,6 @@
       "subtype": "內用藥品",
       "pack": "16粒",
       "qty": 2
-    },
-    {
-      "type": "未對上分類",
-      "name": "480毫升真空保溫瓶(超輕) - 粉黄色",
-      "lastPurchased": "2026-12-04",
-      "daysSince": 0,
-      "suggest": "在途",
-      "note": "分類未對上（暫列）",
-      "image": null,
-      "imageAlt": null,
-      "brands": [
-        {
-          "brand": null,
-          "lastPurchased": "2026-12-04",
-          "daysSince": 0,
-          "image": null,
-          "imageAlt": null,
-          "link": "https://www.hktvmall.com/p/H0273003_S_JON-480-Y",
-          "note": "",
-          "title": "480毫升真空保溫瓶(超輕) - 粉黄色",
-          "qty": 1
-        }
-      ],
-      "qty": 1
     }
   ]
 }
