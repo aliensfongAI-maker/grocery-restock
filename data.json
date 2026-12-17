@@ -6343,12 +6343,12 @@
       "qty": 1
     },
     {
-      "type": "未對上分類",
+      "type": "冷凍／急凍食品",
       "name": "日本 九州產無添加激素雞- 雞肩爽肉(急凍-18°C)",
       "lastPurchased": "2026-12-13",
       "daysSince": 4,
       "suggest": "暫緩",
-      "note": "分類未對上（暫列）",
+      "note": "",
       "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/08f9/4d6c/8c76/GvxZrWaHTv20261006161935_1200.jpg",
       "imageAlt": "日本 九州產無添加激素雞- 雞肩爽肉(急凍-18°C)",
       "brands": [
@@ -6364,16 +6364,16 @@
           "qty": 1
         }
       ],
-      "subtype": null,
+      "subtype": "急凍肉類",
       "qty": 1
     },
     {
-      "type": "未對上分類",
+      "type": "冷凍／急凍食品",
       "name": "日本 九州產無添加激素雞-雞橫隔膜(急凍-18°C)",
       "lastPurchased": "2026-12-13",
       "daysSince": 4,
       "suggest": "暫緩",
-      "note": "分類未對上（暫列）",
+      "note": "",
       "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/341a/8edf/bdfc/TNZOOQOYQP20261006162404_1200.jpg",
       "imageAlt": "日本 九州產無添加激素雞-雞橫隔膜(急凍-18°C)",
       "brands": [
@@ -6389,16 +6389,16 @@
           "qty": 1
         }
       ],
-      "subtype": null,
+      "subtype": "急凍肉類",
       "qty": 1
     },
     {
-      "type": "未對上分類",
+      "type": "冷凍／急凍食品",
       "name": "西班牙Batalle黑豚肉丁(急凍-18°C)",
       "lastPurchased": "2026-12-13",
       "daysSince": 4,
       "suggest": "暫緩",
-      "note": "分類未對上（暫列）",
+      "note": "",
       "image": "https://cdn-mms.hktvmall.com/hktv/mms/uploadProductImage/fc3b/b685/a5b0/RWDrOKVMbI20230612105826_1200.jpg",
       "imageAlt": "西班牙Batalle黑豚肉丁(急凍-18°C)",
       "brands": [
@@ -6414,7 +6414,7 @@
           "qty": 1
         }
       ],
-      "subtype": null,
+      "subtype": "急凍肉類",
       "qty": 1
     },
     {
