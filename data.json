@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:09:28+08:00",
+  "updatedAt": "2026-12-24T10:16:22+08:00",
   "items": [
     {
       "type": "紙品／即棄品",
@@ -2217,6 +2217,56 @@
       "qty": 1
     },
     {
+      "type": "嬰兒用品／食品",
+      "name": "KUKU 啾啾安睡枕 - 粉紅色",
+      "lastPurchased": "2026-12-22",
+      "daysSince": 2,
+      "suggest": "暫緩",
+      "note": "",
+      "image": "https://images.hktv-img.com/images/HKTV/12476/KU2089-Pink_main_32778519_20200118195658_01_96.jpg",
+      "imageAlt": "KUKU 啾啾安睡枕 - 粉紅色",
+      "brands": [
+        {
+          "brand": null,
+          "lastPurchased": "2026-12-22",
+          "daysSince": 2,
+          "image": "https://images.hktv-img.com/images/HKTV/12476/KU2089-Pink_main_32778519_20200118195658_01_96.jpg",
+          "imageAlt": "KUKU 啾啾安睡枕 - 粉紅色",
+          "link": "https://www.hktvmall.com/p/H0260007_S_KU2089-Pink",
+          "note": "",
+          "title": "KUKU 啾啾安睡枕 - 粉紅色",
+          "qty": 1
+        }
+      ],
+      "subtype": "嬰兒用品",
+      "qty": 1
+    },
+    {
+      "type": "嬰兒用品／食品",
+      "name": "[日本製行貨] SmartAngel柔軟清涼枕頭",
+      "lastPurchased": "2026-12-22",
+      "daysSince": 2,
+      "suggest": "暫緩",
+      "note": "",
+      "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/19a9/9bc6/cc43/pAdIpnJzgu20250609160213_96.png",
+      "imageAlt": "[日本製行貨] SmartAngel柔軟清涼枕頭",
+      "brands": [
+        {
+          "brand": null,
+          "lastPurchased": "2026-12-22",
+          "daysSince": 2,
+          "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/19a9/9bc6/cc43/pAdIpnJzgu20250609160213_96.png",
+          "imageAlt": "[日本製行貨] SmartAngel柔軟清涼枕頭",
+          "link": "https://www.hktvmall.com/p/S2273001_S_SA-B052",
+          "note": "",
+          "title": "[日本製行貨] SmartAngel柔軟清涼枕頭",
+          "qty": 1
+        }
+      ],
+      "subtype": "嬰兒用品",
+      "qty": 1
+    },
+    {
       "type": "飲品／即沖飲品",
       "name": "即溶／罐裝咖啡",
       "lastPurchased": "2026-07-02",
@@ -3648,6 +3698,58 @@
       "subtype": "餅乾",
       "pack": "8袋",
       "qty": 8
+    },
+    {
+      "type": "零食／甜品",
+      "name": "Meadows甘栗 100克",
+      "lastPurchased": "2026-12-23",
+      "daysSince": 1,
+      "suggest": "暫緩",
+      "note": "",
+      "image": null,
+      "imageAlt": null,
+      "brands": [
+        {
+          "brand": null,
+          "lastPurchased": "2026-12-23",
+          "daysSince": 1,
+          "image": null,
+          "imageAlt": null,
+          "link": null,
+          "note": "",
+          "title": "Meadows甘栗 100克",
+          "pack": "100克",
+          "qty": 4
+        }
+      ],
+      "subtype": "花生 果仁",
+      "pack": "100克",
+      "qty": 4
+    },
+    {
+      "type": "零食／甜品",
+      "name": "彩虹水晶湯圓27粒裝(急凍-18°C)",
+      "lastPurchased": "2026-12-22",
+      "daysSince": 2,
+      "suggest": "暫緩",
+      "note": "約每 311 日一件 · 預計 309 日要補貨",
+      "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/eeeb/3cc7/35d0/YBVLFmUQbJ20250918180305_96.jpg",
+      "imageAlt": "彩虹水晶湯圓27粒裝(急凍-18°C)",
+      "brands": [
+        {
+          "brand": null,
+          "lastPurchased": "2026-12-22",
+          "daysSince": 2,
+          "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/eeeb/3cc7/35d0/YBVLFmUQbJ20250918180305_96.jpg",
+          "imageAlt": "彩虹水晶湯圓27粒裝(急凍-18°C)",
+          "link": "https://www.hktvmall.com/p/H0888001_S_10015781",
+          "note": "",
+          "title": "彩虹水晶湯圓27粒裝(急凍-18°C)",
+          "qty": 1
+        }
+      ],
+      "subtype": "湯圓",
+      "qty": 1
     },
     {
       "type": "酒類",
@@ -7923,84 +8025,12 @@
       "qty": 2
     },
     {
-      "type": "未對上分類",
-      "name": "KUKU 啾啾安睡枕 - 粉紅色",
-      "lastPurchased": "2026-12-22",
-      "daysSince": 2,
-      "suggest": "暫緩",
-      "note": "分類未對上（暫列）",
-      "image": "https://images.hktv-img.com/images/HKTV/12476/KU2089-Pink_main_32778519_20200118195658_01_96.jpg",
-      "imageAlt": "KUKU 啾啾安睡枕 - 粉紅色",
-      "brands": [
-        {
-          "brand": null,
-          "lastPurchased": "2026-12-22",
-          "daysSince": 2,
-          "image": "https://images.hktv-img.com/images/HKTV/12476/KU2089-Pink_main_32778519_20200118195658_01_96.jpg",
-          "imageAlt": "KUKU 啾啾安睡枕 - 粉紅色",
-          "link": "https://www.hktvmall.com/p/H0260007_S_KU2089-Pink",
-          "note": "",
-          "title": "KUKU 啾啾安睡枕 - 粉紅色",
-          "qty": 1
-        }
-      ],
-      "qty": 1
-    },
-    {
-      "type": "未對上分類",
-      "name": "[日本製行貨] SmartAngel柔軟清涼枕頭",
-      "lastPurchased": "2026-12-22",
-      "daysSince": 2,
-      "suggest": "暫緩",
-      "note": "分類未對上（暫列）",
-      "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/19a9/9bc6/cc43/pAdIpnJzgu20250609160213_96.png",
-      "imageAlt": "[日本製行貨] SmartAngel柔軟清涼枕頭",
-      "brands": [
-        {
-          "brand": null,
-          "lastPurchased": "2026-12-22",
-          "daysSince": 2,
-          "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/19a9/9bc6/cc43/pAdIpnJzgu20250609160213_96.png",
-          "imageAlt": "[日本製行貨] SmartAngel柔軟清涼枕頭",
-          "link": "https://www.hktvmall.com/p/S2273001_S_SA-B052",
-          "note": "",
-          "title": "[日本製行貨] SmartAngel柔軟清涼枕頭",
-          "qty": 1
-        }
-      ],
-      "qty": 1
-    },
-    {
-      "type": "未對上分類",
-      "name": "彩虹水晶湯圓27粒裝(急凍-18°C)",
-      "lastPurchased": "2026-12-22",
-      "daysSince": 2,
-      "suggest": "暫緩",
-      "note": "分類未對上（暫列）；約每 311 日一件 · 預計 309 日要補貨",
-      "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/eeeb/3cc7/35d0/YBVLFmUQbJ20250918180305_96.jpg",
-      "imageAlt": "彩虹水晶湯圓27粒裝(急凍-18°C)",
-      "brands": [
-        {
-          "brand": null,
-          "lastPurchased": "2026-12-22",
-          "daysSince": 2,
-          "image": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/eeeb/3cc7/35d0/YBVLFmUQbJ20250918180305_96.jpg",
-          "imageAlt": "彩虹水晶湯圓27粒裝(急凍-18°C)",
-          "link": "https://www.hktvmall.com/p/H0888001_S_10015781",
-          "note": "",
-          "title": "彩虹水晶湯圓27粒裝(急凍-18°C)",
-          "qty": 1
-        }
-      ],
-      "qty": 1
-    },
-    {
-      "type": "未對上分類",
+      "type": "個人護理用品",
       "name": "Mannings Guardian L型牙縫刷(1.0亳米) 9支",
       "lastPurchased": "2026-12-23",
       "daysSince": 1,
       "suggest": "暫緩",
-      "note": "分類未對上（暫列）",
+      "note": "",
       "image": null,
       "imageAlt": null,
       "brands": [
@@ -8017,34 +8047,9 @@
           "qty": 2
         }
       ],
+      "subtype": "口腔護理",
       "pack": "9支",
       "qty": 2
-    },
-    {
-      "type": "未對上分類",
-      "name": "Meadows甘栗 100克",
-      "lastPurchased": "2026-12-23",
-      "daysSince": 1,
-      "suggest": "暫緩",
-      "note": "分類未對上（暫列）",
-      "image": null,
-      "imageAlt": null,
-      "brands": [
-        {
-          "brand": null,
-          "lastPurchased": "2026-12-23",
-          "daysSince": 1,
-          "image": null,
-          "imageAlt": null,
-          "link": null,
-          "note": "",
-          "title": "Meadows甘栗 100克",
-          "pack": "100克",
-          "qty": 4
-        }
-      ],
-      "pack": "100克",
-      "qty": 4
     }
   ]
 }
